@@ -110,5 +110,8 @@
   "kth-smallest-element-in-a-bst": "Tree",
   "calculate-digit-sum-of-a-string": "String",
   "group-anagrams": "Array",
-  "validate-binary-search-tree": "Tree"
+  "validate-binary-search-tree": "Tree",
+  "minimum-size-subarray-sum": "Array",
+  "minimum-number-of-changes-to-make-binary-string-beautiful": "String",
+  "traffic-signal-color": "Math"
 }
