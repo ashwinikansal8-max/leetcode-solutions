@@ -113,5 +113,7 @@
   "validate-binary-search-tree": "Tree",
   "minimum-size-subarray-sum": "Array",
   "minimum-number-of-changes-to-make-binary-string-beautiful": "String",
-  "traffic-signal-color": "Math"
+  "traffic-signal-color": "Math",
+  "max-consecutive-ones-iii": "Array",
+  "longest-subarray-of-1s-after-deleting-one-element": "Array"
 }
